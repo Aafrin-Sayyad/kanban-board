@@ -108,10 +108,7 @@ Editing tasks without breaking UI
 Add due dates
 Add user authentication
 Backend integration (MongoDB / Firebase)
-Dark mode
-🎥 Demo
 
-(Attach your 3-minute demo video link here)
 
 🙌 Author
 
