@@ -4,6 +4,8 @@ A Trello-like task management application built using React. This project demons
 
 ---
 
+🌐 **Live Demo:** https://kanban-board-chi-indol.vercel.app/
+
 ## 🚀 Features
 
 ### ✅ Level 1 (Core Features)
