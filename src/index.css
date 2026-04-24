@@ -1,0 +1,52 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --cream: #f5f0e8;
+  --parchment: #ede5d0;
+  --ink: #1a1209;
+  --ink-light: #3d2f1a;
+  --ink-muted: #7a6a52;
+  --gold: #b8922a;
+  --gold-light: #d4aa50;
+  --gold-pale: #f0e0b0;
+  --red-priority: #8b1a1a;
+  --red-border: #c0392b;
+  --yellow-priority: #7a6000;
+  --yellow-border: #d4a017;
+  --green-priority: #1a5c2a;
+  --green-border: #27ae60;
+  --shadow-sm: 2px 2px 0px rgba(26,18,9,0.12);
+  --shadow-md: 4px 4px 0px rgba(26,18,9,0.15);
+  --shadow-lg: 6px 6px 0px rgba(26,18,9,0.18);
+  --font-serif: 'Times New Roman', 'IM Fell English', Georgia, serif;
+  --font-display: 'IM Fell English', 'Times New Roman', Georgia, serif;
+}
+
+html, body {
+  height: 100%;
+  background-color: var(--cream);
+  color: var(--ink);
+  font-family: var(--font-serif);
+}
+
+#root {
+  min-height: 100vh;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: var(--parchment); }
+::-webkit-scrollbar-thumb { background: var(--gold); border-radius: 0; }
+
+button {
+  cursor: pointer;
+  font-family: var(--font-serif);
+}
+
+input, select, textarea {
+  font-family: var(--font-serif);
+}
